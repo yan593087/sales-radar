@@ -18,6 +18,11 @@ WATCHLIST = [
     ("n8n-io/n8n", "自动化工作流平台"),
     ("tangency-labs/fieldcraft", "结构 / 热量 / 流体建模"),
     ("codecrafters-io/build-your-own-x", "自己动手造技术的教程菜单"),
+    ("zai-org/Open-AutoGLM", "AI 手机智能体（智谱）"),
+    ("browser-use/browser-use", "AI 自己开浏览器上网干活"),
+    ("FoundationAgents/MetaGPT", "多智能体 AI 软件公司"),
+    ("Roboparty/roboto_origin", "全开源手搓人形机器人（萝博头）"),
+    ("unitreerobotics/xr_teleoperate", "宇树人形机器人 XR 遥操作"),
 ]
 
 BEIJING = timezone(timedelta(hours=8))
