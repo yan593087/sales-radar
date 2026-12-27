@@ -23,6 +23,7 @@ WATCHLIST = [
     ("FoundationAgents/MetaGPT", "多智能体 AI 软件公司"),
     ("Roboparty/roboto_origin", "全开源手搓人形机器人（萝博头）"),
     ("unitreerobotics/xr_teleoperate", "宇树人形机器人 XR 遥操作"),
+    ("ccch1mneyyy/dsh-go", "手机端 AI 智能体 App（等 iPhone 可直接装的版本）"),
 ]
 
 BEIJING = timezone(timedelta(hours=8))
